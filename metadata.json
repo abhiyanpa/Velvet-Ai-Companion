@@ -1,0 +1,7 @@
+{
+  "name": "Velvet - AI Companion",
+  "description": "An intimate, sophisticated AI companion platform designed for adult emotional and romantic connection.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
